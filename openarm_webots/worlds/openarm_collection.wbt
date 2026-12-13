@@ -1,12 +1,12 @@
 #VRML_SIM R2025a utf8
 
-EXTERNPROTO "/home/desktop/lerobot/openarm_webots/.assets/webots/projects/objects/floors/protos/RectangleArena.proto"
-EXTERNPROTO "/home/desktop/lerobot/openarm_webots/.assets/webots/projects/objects/backgrounds/protos/TexturedBackground.proto"
-EXTERNPROTO "/home/desktop/lerobot/openarm_webots/.assets/webots/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
-EXTERNPROTO "/home/desktop/lerobot/openarm_webots/.assets/webots/projects/objects/tables/protos/Table.proto"
-EXTERNPROTO "/home/desktop/lerobot/openarm_webots/.assets/webots/projects/objects/factory/containers/protos/PlasticCrate.proto"
-EXTERNPROTO "/home/desktop/lerobot/openarm_webots/.assets/webots/projects/appearances/protos/Parquetry.proto"
-EXTERNPROTO "/home/desktop/lerobot/openarm_webots/.assets/webots/projects/appearances/protos/VarnishedPine.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/Table.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/PlasticCrate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/VarnishedPine.proto"
 
 WorldInfo {
   title "OpenArm 2.0 laboratory - randomized handoff styles"
@@ -39,7 +39,7 @@ DEF OPENARM Robot {
       children [
         DEF body_link0_visual CadShape {
           url [
-            "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/body/v2.0/meshes/visual/body_link0.dae"
+            "../meshes/upstream/assets/body/v2.0/meshes/visual/body_link0.dae"
           ]
         }
         Solid {
@@ -47,7 +47,7 @@ DEF OPENARM Robot {
           children [
             DEF zed_mount_visual CadShape {
               url [
-                "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/accessory/zed_mount/meshes/visual/zed_mount.dae"
+                "../meshes/upstream/assets/accessory/zed_mount/meshes/visual/zed_mount.dae"
               ]
             }
             Solid {
@@ -83,12 +83,12 @@ DEF OPENARM Robot {
             children [
               DEF openarm_body_zed_support_base_link_support_collision_0 Mesh {
                 url [
-                  "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_body_zed_support_base_link_support_collision_0.stl"
+                  "../meshes/collision_optimized/openarm_body_zed_support_base_link_support_collision_0.stl"
                 ]
               }
               DEF openarm_body_zed_support_base_link_shell_collision_0 Mesh {
                 url [
-                  "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_body_zed_support_base_link_shell_collision_0.stl"
+                  "../meshes/collision_optimized/openarm_body_zed_support_base_link_shell_collision_0.stl"
                 ]
               }
             ]
@@ -106,7 +106,7 @@ DEF OPENARM Robot {
               children [
                 DEF base_link_visual_cw CadShape {
                   url [
-                    "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/base_link.dae"
+                    "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/base_link.dae"
                   ]
                   ccw FALSE
                 }
@@ -138,7 +138,7 @@ DEF OPENARM Robot {
                     children [
                       DEF link1_visual_cw CadShape {
                         url [
-                          "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link1.dae"
+                          "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link1.dae"
                         ]
                         ccw FALSE
                       }
@@ -170,7 +170,7 @@ DEF OPENARM Robot {
                           children [
                             DEF link2_visual_cw CadShape {
                               url [
-                                "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link2.dae"
+                                "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link2.dae"
                               ]
                               ccw FALSE
                             }
@@ -199,7 +199,7 @@ DEF OPENARM Robot {
                             children [
                               DEF link3_visual CadShape {
                                 url [
-                                  "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link3.dae"
+                                  "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link3.dae"
                                 ]
                               }
                               HingeJoint {
@@ -224,7 +224,7 @@ DEF OPENARM Robot {
                                   children [
                                     DEF link4_visual CadShape {
                                       url [
-                                        "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link4.dae"
+                                        "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link4.dae"
                                       ]
                                     }
                                     HingeJoint {
@@ -253,7 +253,7 @@ DEF OPENARM Robot {
                                             children [
                                               DEF link5_visual_cw CadShape {
                                                 url [
-                                                  "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link5.dae"
+                                                  "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link5.dae"
                                                 ]
                                                 ccw FALSE
                                               }
@@ -285,7 +285,7 @@ DEF OPENARM Robot {
                                                   children [
                                                     DEF link6_visual_cw CadShape {
                                                       url [
-                                                        "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link6.dae"
+                                                        "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link6.dae"
                                                       ]
                                                       ccw FALSE
                                                     }
@@ -328,7 +328,7 @@ DEF OPENARM Robot {
                                                         children [
                                                           DEF ee_base_link_visual_cw CadShape {
                                                             url [
-                                                              "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/ee_base_link.dae"
+                                                              "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/ee_base_link.dae"
                                                             ]
                                                             ccw FALSE
                                                           }
@@ -359,7 +359,7 @@ DEF OPENARM Robot {
                                                               children [
                                                                 DEF finger_inner_visual_cw CadShape {
                                                                   url [
-                                                                    "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_inner.dae"
+                                                                    "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/finger_inner.dae"
                                                                   ]
                                                                   ccw FALSE
                                                                 }
@@ -611,7 +611,7 @@ DEF OPENARM Robot {
                                                               children [
                                                                 DEF finger_outer_visual_cw CadShape {
                                                                   url [
-                                                                    "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_outer.dae"
+                                                                    "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/finger_outer.dae"
                                                                   ]
                                                                   ccw FALSE
                                                                 }
@@ -843,7 +843,7 @@ DEF OPENARM Robot {
                                                     name "openarm_left_ee_base_link"
                                                     boundingObject DEF openarm_left_ee_base_link_collision_0 Mesh {
                                                       url [
-                                                        "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_left_ee_base_link_collision_0.stl"
+                                                        "../meshes/collision_optimized/openarm_left_ee_base_link_collision_0.stl"
                                                       ]
                                                     }
                                                     physics Physics {
@@ -856,7 +856,7 @@ DEF OPENARM Robot {
                                               name "openarm_left_link6"
                                               boundingObject DEF openarm_left_link6_collision_0 Mesh {
                                                 url [
-                                                  "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_left_link6_collision_0.stl"
+                                                  "../meshes/collision_optimized/openarm_left_link6_collision_0.stl"
                                                 ]
                                               }
                                               physics Physics {
@@ -869,7 +869,7 @@ DEF OPENARM Robot {
                                         name "openarm_left_link5"
                                         boundingObject DEF openarm_left_link5_collision_0 Mesh {
                                           url [
-                                            "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_left_link5_collision_0.stl"
+                                            "../meshes/collision_optimized/openarm_left_link5_collision_0.stl"
                                           ]
                                         }
                                         physics Physics {
@@ -882,7 +882,7 @@ DEF OPENARM Robot {
                                   name "openarm_left_link4"
                                   boundingObject DEF openarm_left_link4_collision_0 Mesh {
                                     url [
-                                      "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_left_link4_collision_0.stl"
+                                      "../meshes/collision_optimized/openarm_left_link4_collision_0.stl"
                                     ]
                                   }
                                   physics Physics {
@@ -895,7 +895,7 @@ DEF OPENARM Robot {
                             name "openarm_left_link3"
                             boundingObject DEF openarm_left_link3_collision_0 Mesh {
                               url [
-                                "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_left_link3_collision_0.stl"
+                                "../meshes/collision_optimized/openarm_left_link3_collision_0.stl"
                               ]
                             }
                             physics Physics {
@@ -908,7 +908,7 @@ DEF OPENARM Robot {
                       name "openarm_left_link2"
                       boundingObject DEF openarm_left_link2_collision_0 Mesh {
                         url [
-                          "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_left_link2_collision_0.stl"
+                          "../meshes/collision_optimized/openarm_left_link2_collision_0.stl"
                         ]
                       }
                       physics Physics {
@@ -921,7 +921,7 @@ DEF OPENARM Robot {
                 name "openarm_left_link1"
                 boundingObject DEF openarm_left_link1_collision_0 Mesh {
                   url [
-                    "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_left_link1_collision_0.stl"
+                    "../meshes/collision_optimized/openarm_left_link1_collision_0.stl"
                   ]
                 }
                 physics Physics {
@@ -934,7 +934,7 @@ DEF OPENARM Robot {
           name "openarm_left_base_link"
           boundingObject DEF openarm_left_base_link_collision_0 Mesh {
             url [
-              "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_left_base_link_collision_0.stl"
+              "../meshes/collision_optimized/openarm_left_base_link_collision_0.stl"
             ]
           }
           physics Physics {
@@ -947,7 +947,7 @@ DEF OPENARM Robot {
           children [
             DEF base_link_visual CadShape {
               url [
-                "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/base_link.dae"
+                "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/base_link.dae"
               ]
             }
             HingeJoint {
@@ -973,7 +973,7 @@ DEF OPENARM Robot {
                 children [
                   DEF link1_visual CadShape {
                     url [
-                      "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link1.dae"
+                      "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link1.dae"
                     ]
                   }
                   HingeJoint {
@@ -999,7 +999,7 @@ DEF OPENARM Robot {
                       children [
                         DEF link2_visual CadShape {
                           url [
-                            "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link2.dae"
+                            "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link2.dae"
                           ]
                         }
                         HingeJoint {
@@ -1068,7 +1068,7 @@ DEF OPENARM Robot {
                                         children [
                                           DEF link5_visual CadShape {
                                             url [
-                                              "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link5.dae"
+                                              "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link5.dae"
                                             ]
                                           }
                                           HingeJoint {
@@ -1094,7 +1094,7 @@ DEF OPENARM Robot {
                                               children [
                                                 DEF link6_visual CadShape {
                                                   url [
-                                                    "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link6.dae"
+                                                    "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link6.dae"
                                                   ]
                                                 }
                                                 HingeJoint {
@@ -1133,7 +1133,7 @@ DEF OPENARM Robot {
                                                         children [
                                                           DEF ee_base_link_visual CadShape {
                                                             url [
-                                                              "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/ee_base_link.dae"
+                                                              "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/ee_base_link.dae"
                                                             ]
                                                           }
                                                         ]
@@ -1160,7 +1160,7 @@ DEF OPENARM Robot {
                                                           children [
                                                             DEF finger_inner_visual CadShape {
                                                               url [
-                                                                "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_inner.dae"
+                                                                "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/finger_inner.dae"
                                                               ]
                                                             }
                                                           ]
@@ -1406,7 +1406,7 @@ DEF OPENARM Robot {
                                                           children [
                                                             DEF finger_outer_visual CadShape {
                                                               url [
-                                                                "/home/desktop/lerobot/openarm_webots/.assets/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_outer.dae"
+                                                                "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/finger_outer.dae"
                                                               ]
                                                             }
                                                           ]
@@ -1635,7 +1635,7 @@ DEF OPENARM Robot {
                                                     name "openarm_right_ee_base_link"
                                                     boundingObject DEF openarm_right_ee_base_link_collision_0 Mesh {
                                                       url [
-                                                        "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_right_ee_base_link_collision_0.stl"
+                                                        "../meshes/collision_optimized/openarm_right_ee_base_link_collision_0.stl"
                                                       ]
                                                     }
                                                     physics Physics {
@@ -1648,7 +1648,7 @@ DEF OPENARM Robot {
                                               name "openarm_right_link6"
                                               boundingObject DEF openarm_right_link6_collision_0 Mesh {
                                                 url [
-                                                  "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_right_link6_collision_0.stl"
+                                                  "../meshes/collision_optimized/openarm_right_link6_collision_0.stl"
                                                 ]
                                               }
                                               physics Physics {
@@ -1661,7 +1661,7 @@ DEF OPENARM Robot {
                                         name "openarm_right_link5"
                                         boundingObject DEF openarm_right_link5_collision_0 Mesh {
                                           url [
-                                            "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_right_link5_collision_0.stl"
+                                            "../meshes/collision_optimized/openarm_right_link5_collision_0.stl"
                                           ]
                                         }
                                         physics Physics {
@@ -1674,7 +1674,7 @@ DEF OPENARM Robot {
                                   name "openarm_right_link4"
                                   boundingObject DEF openarm_right_link4_collision_0 Mesh {
                                     url [
-                                      "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_right_link4_collision_0.stl"
+                                      "../meshes/collision_optimized/openarm_right_link4_collision_0.stl"
                                     ]
                                   }
                                   physics Physics {
@@ -1687,7 +1687,7 @@ DEF OPENARM Robot {
                             name "openarm_right_link3"
                             boundingObject DEF openarm_right_link3_collision_0 Mesh {
                               url [
-                                "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_right_link3_collision_0.stl"
+                                "../meshes/collision_optimized/openarm_right_link3_collision_0.stl"
                               ]
                             }
                             physics Physics {
@@ -1700,7 +1700,7 @@ DEF OPENARM Robot {
                       name "openarm_right_link2"
                       boundingObject DEF openarm_right_link2_collision_0 Mesh {
                         url [
-                          "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_right_link2_collision_0.stl"
+                          "../meshes/collision_optimized/openarm_right_link2_collision_0.stl"
                         ]
                       }
                       physics Physics {
@@ -1713,7 +1713,7 @@ DEF OPENARM Robot {
                 name "openarm_right_link1"
                 boundingObject DEF openarm_right_link1_collision_0 Mesh {
                   url [
-                    "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_right_link1_collision_0.stl"
+                    "../meshes/collision_optimized/openarm_right_link1_collision_0.stl"
                   ]
                 }
                 physics Physics {
@@ -1726,7 +1726,7 @@ DEF OPENARM Robot {
           name "openarm_right_base_link"
           boundingObject DEF openarm_right_base_link_collision_0 Mesh {
             url [
-              "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_right_base_link_collision_0.stl"
+              "../meshes/collision_optimized/openarm_right_base_link_collision_0.stl"
             ]
           }
           physics Physics {
@@ -1740,32 +1740,32 @@ DEF OPENARM Robot {
         children [
           DEF openarm_body_link0_column_collision_0 Mesh {
             url [
-              "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_body_link0_column_collision_0.stl"
+              "../meshes/collision_optimized/openarm_body_link0_column_collision_0.stl"
             ]
           }
           DEF openarm_body_link0_diagonal_brace_collision_0 Mesh {
             url [
-              "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_body_link0_diagonal_brace_collision_0.stl"
+              "../meshes/collision_optimized/openarm_body_link0_diagonal_brace_collision_0.stl"
             ]
           }
           DEF openarm_body_link0_chest_cover_collision_0 Mesh {
             url [
-              "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_body_link0_chest_cover_collision_0.stl"
+              "../meshes/collision_optimized/openarm_body_link0_chest_cover_collision_0.stl"
             ]
           }
           DEF openarm_body_link0_base_plate_collision_0 Mesh {
             url [
-              "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_body_link0_base_plate_collision_0.stl"
+              "../meshes/collision_optimized/openarm_body_link0_base_plate_collision_0.stl"
             ]
           }
           DEF openarm_body_link0_base_bracket_left_collision_0 Mesh {
             url [
-              "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_body_link0_base_bracket_left_collision_0.stl"
+              "../meshes/collision_optimized/openarm_body_link0_base_bracket_left_collision_0.stl"
             ]
           }
           DEF openarm_body_link0_base_bracket_right_collision_0 Mesh {
             url [
-              "/home/desktop/lerobot/openarm_webots/meshes/collision_optimized/openarm_body_link0_base_bracket_right_collision_0.stl"
+              "../meshes/collision_optimized/openarm_body_link0_base_bracket_right_collision_0.stl"
             ]
           }
         ]
@@ -1914,22 +1914,22 @@ DEF BOTTLE Solid {
       appearance PBRAppearance {
         baseColorMap ImageTexture {
           url [
-            "/home/desktop/lerobot/openarm_webots/.assets/webots/projects/objects/drinks/protos/textures/heineken_base_color.png"
+            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/textures/heineken_base_color.png"
           ]
         }
         roughnessMap ImageTexture {
           url [
-            "/home/desktop/lerobot/openarm_webots/.assets/webots/projects/objects/drinks/protos/textures/heineken_roughness.jpg"
+            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/textures/heineken_roughness.jpg"
           ]
         }
         metalnessMap ImageTexture {
           url [
-            "/home/desktop/lerobot/openarm_webots/.assets/webots/projects/objects/drinks/protos/textures/heineken_metalness.jpg"
+            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/textures/heineken_metalness.jpg"
           ]
         }
         normalMap ImageTexture {
           url [
-            "/home/desktop/lerobot/openarm_webots/.assets/webots/projects/objects/drinks/protos/textures/heineken_normal.jpg"
+            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/textures/heineken_normal.jpg"
           ]
         }
       }

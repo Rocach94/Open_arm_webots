@@ -29,13 +29,13 @@ PROTO OpenArmV2 [
       Solid {
         children [
           DEF body_link0_visual CadShape {
-            url "/home/desktop/OpenArm/openarm_description/assets/body/v2.0/meshes/visual/body_link0.dae"
+            url "../meshes/upstream/assets/body/v2.0/meshes/visual/body_link0.dae"
           }
           Solid {
             translation 0.030000 0.000000 0.743000
             children [
               DEF zed_mount_visual CadShape {
-                url "/home/desktop/OpenArm/openarm_description/assets/accessory/zed_mount/meshes/visual/zed_mount.dae"
+                url "../meshes/upstream/assets/accessory/zed_mount/meshes/visual/zed_mount.dae"
               }
               Solid {
                 translation 0.038645 0.000967 0.071038
@@ -64,10 +64,10 @@ PROTO OpenArmV2 [
             boundingObject Group {
               children [
                 DEF openarm_body_zed_support_base_link_support_collision_0 Mesh {
-                  url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_zed_support_base_link_support_collision_0.stl"
+                  url "../meshes/collision_optimized/openarm_body_zed_support_base_link_support_collision_0.stl"
                 }
                 DEF openarm_body_zed_support_base_link_shell_collision_0 Mesh {
-                  url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_zed_support_base_link_shell_collision_0.stl"
+                  url "../meshes/collision_optimized/openarm_body_zed_support_base_link_shell_collision_0.stl"
                 }
               ]
             }
@@ -88,7 +88,7 @@ PROTO OpenArmV2 [
                 scale 1.000000 -1.000000 1.000000
                 children [
                   DEF base_link_visual_cw CadShape {
-                    url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/base_link.dae"
+                    url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/base_link.dae"
                     ccw FALSE
                   }
                 ]
@@ -117,7 +117,7 @@ PROTO OpenArmV2 [
                       scale 1.000000 -1.000000 1.000000
                       children [
                         DEF link1_visual_cw CadShape {
-                          url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link1.dae"
+                          url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link1.dae"
                           ccw FALSE
                         }
                       ]
@@ -146,7 +146,7 @@ PROTO OpenArmV2 [
                             scale 1.000000 -1.000000 1.000000
                             children [
                               DEF link2_visual_cw CadShape {
-                                url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link2.dae"
+                                url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link2.dae"
                                 ccw FALSE
                               }
                             ]
@@ -172,7 +172,7 @@ PROTO OpenArmV2 [
                               translation 0.000000 0.000000 -0.066250
                               children [
                                 DEF link3_visual CadShape {
-                                  url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link3.dae"
+                                  url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link3.dae"
                                 }
                                 HingeJoint {
                                   jointParameters HingeJointParameters {
@@ -194,7 +194,7 @@ PROTO OpenArmV2 [
                                     translation 0.000000 0.000000 -0.153750
                                     children [
                                       DEF link4_visual CadShape {
-                                        url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link4.dae"
+                                        url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link4.dae"
                                       }
                                       HingeJoint {
                                         jointParameters HingeJointParameters {
@@ -220,7 +220,7 @@ PROTO OpenArmV2 [
                                               scale 1.000000 -1.000000 1.000000
                                               children [
                                                 DEF link5_visual_cw CadShape {
-                                                  url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link5.dae"
+                                                  url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link5.dae"
                                                   ccw FALSE
                                                 }
                                               ]
@@ -249,7 +249,7 @@ PROTO OpenArmV2 [
                                                     scale 1.000000 -1.000000 1.000000
                                                     children [
                                                       DEF link6_visual_cw CadShape {
-                                                        url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link6.dae"
+                                                        url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link6.dae"
                                                         ccw FALSE
                                                       }
                                                     ]
@@ -276,7 +276,7 @@ PROTO OpenArmV2 [
                                                           scale 1.000000 -1.000000 1.000000
                                                           children [
                                                             DEF ee_base_link_visual_cw CadShape {
-                                                              url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/ee_base_link.dae"
+                                                              url "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/ee_base_link.dae"
                                                               ccw FALSE
                                                             }
                                                           ]
@@ -304,7 +304,7 @@ PROTO OpenArmV2 [
                                                                 scale 1.000000 -1.000000 1.000000
                                                                 children [
                                                                   DEF finger_inner_visual_cw CadShape {
-                                                                    url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_inner.dae"
+                                                                    url "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/finger_inner.dae"
                                                                     ccw FALSE
                                                                   }
                                                                 ]
@@ -372,7 +372,7 @@ PROTO OpenArmV2 [
                                                                 scale 1.000000 -1.000000 1.000000
                                                                 children [
                                                                   DEF finger_outer_visual_cw CadShape {
-                                                                    url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_outer.dae"
+                                                                    url "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/finger_outer.dae"
                                                                     ccw FALSE
                                                                   }
                                                                 ]
@@ -421,7 +421,7 @@ PROTO OpenArmV2 [
                                                       ]
                                                       name "openarm_left_ee_base_link"
                                                       boundingObject DEF openarm_left_ee_base_link_collision_0 Mesh {
-                                                        url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_ee_base_link_collision_0.stl"
+                                                        url "../meshes/collision_optimized/openarm_left_ee_base_link_collision_0.stl"
                                                       }
                                                       physics Physics {
                                                         density -1
@@ -437,7 +437,7 @@ PROTO OpenArmV2 [
                                                 ]
                                                 name "openarm_left_link6"
                                                 boundingObject DEF openarm_left_link6_collision_0 Mesh {
-                                                  url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link6_collision_0.stl"
+                                                  url "../meshes/collision_optimized/openarm_left_link6_collision_0.stl"
                                                 }
                                                 physics Physics {
                                                   density -1
@@ -453,7 +453,7 @@ PROTO OpenArmV2 [
                                           ]
                                           name "openarm_left_link5"
                                           boundingObject DEF openarm_left_link5_collision_0 Mesh {
-                                            url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link5_collision_0.stl"
+                                            url "../meshes/collision_optimized/openarm_left_link5_collision_0.stl"
                                           }
                                           physics Physics {
                                             density -1
@@ -469,7 +469,7 @@ PROTO OpenArmV2 [
                                     ]
                                     name "openarm_left_link4"
                                     boundingObject DEF openarm_left_link4_collision_0 Mesh {
-                                      url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link4_collision_0.stl"
+                                      url "../meshes/collision_optimized/openarm_left_link4_collision_0.stl"
                                     }
                                     physics Physics {
                                       density -1
@@ -485,7 +485,7 @@ PROTO OpenArmV2 [
                               ]
                               name "openarm_left_link3"
                               boundingObject DEF openarm_left_link3_collision_0 Mesh {
-                                url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link3_collision_0.stl"
+                                url "../meshes/collision_optimized/openarm_left_link3_collision_0.stl"
                               }
                               physics Physics {
                                 density -1
@@ -501,7 +501,7 @@ PROTO OpenArmV2 [
                         ]
                         name "openarm_left_link2"
                         boundingObject DEF openarm_left_link2_collision_0 Mesh {
-                          url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link2_collision_0.stl"
+                          url "../meshes/collision_optimized/openarm_left_link2_collision_0.stl"
                         }
                         physics Physics {
                           density -1
@@ -517,7 +517,7 @@ PROTO OpenArmV2 [
                   ]
                   name "openarm_left_link1"
                   boundingObject DEF openarm_left_link1_collision_0 Mesh {
-                    url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link1_collision_0.stl"
+                    url "../meshes/collision_optimized/openarm_left_link1_collision_0.stl"
                   }
                   physics Physics {
                     density -1
@@ -533,7 +533,7 @@ PROTO OpenArmV2 [
             ]
             name "openarm_left_base_link"
             boundingObject DEF openarm_left_base_link_collision_0 Mesh {
-              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_base_link_collision_0.stl"
+              url "../meshes/collision_optimized/openarm_left_base_link_collision_0.stl"
             }
             physics Physics {
               density -1
@@ -549,7 +549,7 @@ PROTO OpenArmV2 [
             translation 0.000000 -0.030000 0.697000
             children [
               DEF base_link_visual CadShape {
-                url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/base_link.dae"
+                url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/base_link.dae"
               }
               HingeJoint {
                 jointParameters HingeJointParameters {
@@ -572,7 +572,7 @@ PROTO OpenArmV2 [
                   translation 0.000000 -0.062500 0.000000
                   children [
                     DEF link1_visual CadShape {
-                      url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link1.dae"
+                      url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link1.dae"
                     }
                     HingeJoint {
                       jointParameters HingeJointParameters {
@@ -595,7 +595,7 @@ PROTO OpenArmV2 [
                         translation 0.000000 -0.060000 0.000000
                         children [
                           DEF link2_visual CadShape {
-                            url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link2.dae"
+                            url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link2.dae"
                           }
                           HingeJoint {
                             jointParameters HingeJointParameters {
@@ -659,7 +659,7 @@ PROTO OpenArmV2 [
                                           translation 0.000000 0.000000 -0.095500
                                           children [
                                             DEF link5_visual CadShape {
-                                              url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link5.dae"
+                                              url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link5.dae"
                                             }
                                             HingeJoint {
                                               jointParameters HingeJointParameters {
@@ -682,7 +682,7 @@ PROTO OpenArmV2 [
                                                 translation 0.000000 0.000000 -0.120500
                                                 children [
                                                   DEF link6_visual CadShape {
-                                                    url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link6.dae"
+                                                    url "../meshes/upstream/assets/arm/openarm_v2.0/meshes/visual/link6.dae"
                                                   }
                                                   HingeJoint {
                                                     jointParameters HingeJointParameters {
@@ -705,7 +705,7 @@ PROTO OpenArmV2 [
                                                           translation 0.020500 0.000000 0.000000
                                                           children [
                                                             DEF ee_base_link_visual CadShape {
-                                                              url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/ee_base_link.dae"
+                                                              url "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/ee_base_link.dae"
                                                             }
                                                           ]
                                                         }
@@ -729,7 +729,7 @@ PROTO OpenArmV2 [
                                                             translation -0.001430 0.018000 -0.068000
                                                             children [
                                                               DEF finger_inner_visual CadShape {
-                                                                url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_inner.dae"
+                                                                url "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/finger_inner.dae"
                                                               }
                                                             ]
                                                             name "openarm_right_ee_link1"
@@ -791,7 +791,7 @@ PROTO OpenArmV2 [
                                                             translation -0.001430 -0.018000 -0.068000
                                                             children [
                                                               DEF finger_outer_visual CadShape {
-                                                                url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_outer.dae"
+                                                                url "../meshes/upstream/assets/end_effector/pinch_gripper/meshes/visual/finger_outer.dae"
                                                               }
                                                             ]
                                                             name "openarm_right_ee_link2"
@@ -837,7 +837,7 @@ PROTO OpenArmV2 [
                                                       ]
                                                       name "openarm_right_ee_base_link"
                                                       boundingObject DEF openarm_right_ee_base_link_collision_0 Mesh {
-                                                        url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_ee_base_link_collision_0.stl"
+                                                        url "../meshes/collision_optimized/openarm_right_ee_base_link_collision_0.stl"
                                                       }
                                                       physics Physics {
                                                         density -1
@@ -853,7 +853,7 @@ PROTO OpenArmV2 [
                                                 ]
                                                 name "openarm_right_link6"
                                                 boundingObject DEF openarm_right_link6_collision_0 Mesh {
-                                                  url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link6_collision_0.stl"
+                                                  url "../meshes/collision_optimized/openarm_right_link6_collision_0.stl"
                                                 }
                                                 physics Physics {
                                                   density -1
@@ -869,7 +869,7 @@ PROTO OpenArmV2 [
                                           ]
                                           name "openarm_right_link5"
                                           boundingObject DEF openarm_right_link5_collision_0 Mesh {
-                                            url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link5_collision_0.stl"
+                                            url "../meshes/collision_optimized/openarm_right_link5_collision_0.stl"
                                           }
                                           physics Physics {
                                             density -1
@@ -885,7 +885,7 @@ PROTO OpenArmV2 [
                                     ]
                                     name "openarm_right_link4"
                                     boundingObject DEF openarm_right_link4_collision_0 Mesh {
-                                      url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link4_collision_0.stl"
+                                      url "../meshes/collision_optimized/openarm_right_link4_collision_0.stl"
                                     }
                                     physics Physics {
                                       density -1
@@ -901,7 +901,7 @@ PROTO OpenArmV2 [
                               ]
                               name "openarm_right_link3"
                               boundingObject DEF openarm_right_link3_collision_0 Mesh {
-                                url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link3_collision_0.stl"
+                                url "../meshes/collision_optimized/openarm_right_link3_collision_0.stl"
                               }
                               physics Physics {
                                 density -1
@@ -917,7 +917,7 @@ PROTO OpenArmV2 [
                         ]
                         name "openarm_right_link2"
                         boundingObject DEF openarm_right_link2_collision_0 Mesh {
-                          url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link2_collision_0.stl"
+                          url "../meshes/collision_optimized/openarm_right_link2_collision_0.stl"
                         }
                         physics Physics {
                           density -1
@@ -933,7 +933,7 @@ PROTO OpenArmV2 [
                   ]
                   name "openarm_right_link1"
                   boundingObject DEF openarm_right_link1_collision_0 Mesh {
-                    url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link1_collision_0.stl"
+                    url "../meshes/collision_optimized/openarm_right_link1_collision_0.stl"
                   }
                   physics Physics {
                     density -1
@@ -949,7 +949,7 @@ PROTO OpenArmV2 [
             ]
             name "openarm_right_base_link"
             boundingObject DEF openarm_right_base_link_collision_0 Mesh {
-              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_base_link_collision_0.stl"
+              url "../meshes/collision_optimized/openarm_right_base_link_collision_0.stl"
             }
             physics Physics {
               density -1
@@ -966,22 +966,22 @@ PROTO OpenArmV2 [
         boundingObject Group {
           children [
             DEF openarm_body_link0_column_collision_0 Mesh {
-              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_column_collision_0.stl"
+              url "../meshes/collision_optimized/openarm_body_link0_column_collision_0.stl"
             }
             DEF openarm_body_link0_diagonal_brace_collision_0 Mesh {
-              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_diagonal_brace_collision_0.stl"
+              url "../meshes/collision_optimized/openarm_body_link0_diagonal_brace_collision_0.stl"
             }
             DEF openarm_body_link0_chest_cover_collision_0 Mesh {
-              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_chest_cover_collision_0.stl"
+              url "../meshes/collision_optimized/openarm_body_link0_chest_cover_collision_0.stl"
             }
             DEF openarm_body_link0_base_plate_collision_0 Mesh {
-              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_base_plate_collision_0.stl"
+              url "../meshes/collision_optimized/openarm_body_link0_base_plate_collision_0.stl"
             }
             DEF openarm_body_link0_base_bracket_left_collision_0 Mesh {
-              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_base_bracket_left_collision_0.stl"
+              url "../meshes/collision_optimized/openarm_body_link0_base_bracket_left_collision_0.stl"
             }
             DEF openarm_body_link0_base_bracket_right_collision_0 Mesh {
-              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_base_bracket_right_collision_0.stl"
+              url "../meshes/collision_optimized/openarm_body_link0_base_bracket_right_collision_0.stl"
             }
           ]
         }
