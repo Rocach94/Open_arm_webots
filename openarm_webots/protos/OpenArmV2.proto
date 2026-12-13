@@ -1,0 +1,1001 @@
+#VRML_SIM R2025a utf8
+# license: Apache License 2.0
+# license url: http://www.apache.org/licenses/LICENSE-2.0
+# This is a proto file for Webots for the OpenArmV2
+# Extracted from: /home/desktop/OpenArm/openarm_webots/openarm_v2_webots.urdf
+
+PROTO OpenArmV2 [
+  field  SFVec3f     translation     0 0 0
+  field  SFRotation  rotation        0 0 1 0
+  field  SFString    name            "OpenArmV2"  # Is `Robot.name`.
+  field  SFString    controller      "void"       # Is `Robot.controller`.
+  field  MFString    controllerArgs  []           # Is `Robot.controllerArgs`.
+  field  SFString    customData      ""           # Is `Robot.customData`.
+  field  SFBool      supervisor      FALSE        # Is `Robot.supervisor`.
+  field  SFBool      synchronization TRUE         # Is `Robot.synchronization`.
+  field  SFBool      selfCollision   FALSE        # Is `Robot.selfCollision`.
+]
+{
+  Robot {
+    translation IS translation
+    rotation IS rotation
+    controller IS controller
+    controllerArgs IS controllerArgs
+    customData IS customData
+    supervisor IS supervisor
+    synchronization IS synchronization
+    selfCollision IS selfCollision
+    children [
+      Solid {
+        children [
+          DEF body_link0_visual CadShape {
+            url "/home/desktop/OpenArm/openarm_description/assets/body/v2.0/meshes/visual/body_link0.dae"
+          }
+          Solid {
+            translation 0.030000 0.000000 0.743000
+            children [
+              DEF zed_mount_visual CadShape {
+                url "/home/desktop/OpenArm/openarm_description/assets/accessory/zed_mount/meshes/visual/zed_mount.dae"
+              }
+              Solid {
+                translation 0.038645 0.000967 0.071038
+                rotation 0.000000 1.000000 0.000000 1.082104
+                children [
+                  Shape {
+                    appearance DEF zedm_mat PBRAppearance {
+                      baseColor 0.500000 0.500000 0.500000
+                      roughness 1.000000
+                      metalness 0
+                    }
+                    geometry Box {
+                       size 0.170000 0.035000 0.025000
+                    }
+                  }
+                ]
+                name "openarm_body_zed_camera_center"
+                boundingObject Box {
+                   size 0.170000 0.035000 0.025000
+                }
+                physics Physics {
+                }
+              }
+            ]
+            name "openarm_body_zed_support_base_link"
+            boundingObject Group {
+              children [
+                DEF openarm_body_zed_support_base_link_support_collision_0 Mesh {
+                  url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_zed_support_base_link_support_collision_0.stl"
+                }
+                DEF openarm_body_zed_support_base_link_shell_collision_0 Mesh {
+                  url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_zed_support_base_link_shell_collision_0.stl"
+                }
+              ]
+            }
+            physics Physics {
+              density -1
+              mass 0.137040
+              centerOfMass [ 0.014296 0.003495 0.047826 ]
+              inertiaMatrix [
+                1.829300e-04 1.124700e-04 1.277900e-04
+                -6.399700e-06 -3.102400e-05 -8.652600e-06
+              ]
+            }
+          }
+          Solid {
+            translation 0.000000 0.030000 0.697000
+            children [
+              Transform {
+                scale 1.000000 -1.000000 1.000000
+                children [
+                  DEF base_link_visual_cw CadShape {
+                    url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/base_link.dae"
+                    ccw FALSE
+                  }
+                ]
+              }
+              HingeJoint {
+                jointParameters HingeJointParameters {
+                  axis 0.000000 1.000000 0.000000
+                  anchor 0.000000 0.062500 0.000000
+                }
+                device [
+                  RotationalMotor {
+                    name "openarm_left_joint1"
+                    maxVelocity 16.755
+                    minPosition -3.4907
+                    maxPosition 1.3963
+                    maxTorque 40.0
+                  }
+                  PositionSensor {
+                    name "openarm_left_joint1_sensor"
+                  }
+                ]
+                endPoint Solid {
+                  translation 0.000000 0.062500 0.000000
+                  children [
+                    Transform {
+                      scale 1.000000 -1.000000 1.000000
+                      children [
+                        DEF link1_visual_cw CadShape {
+                          url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link1.dae"
+                          ccw FALSE
+                        }
+                      ]
+                    }
+                    HingeJoint {
+                      jointParameters HingeJointParameters {
+                        axis -1.000000 0.000000 0.000000
+                        anchor 0.000000 0.060000 0.000000
+                      }
+                      device [
+                        RotationalMotor {
+                          name "openarm_left_joint2"
+                          maxVelocity 16.755
+                          minPosition -3.3161
+                          maxPosition 0.17453
+                          maxTorque 40.0
+                        }
+                        PositionSensor {
+                          name "openarm_left_joint2_sensor"
+                        }
+                      ]
+                      endPoint Solid {
+                        translation 0.000000 0.060000 0.000000
+                        children [
+                          Transform {
+                            scale 1.000000 -1.000000 1.000000
+                            children [
+                              DEF link2_visual_cw CadShape {
+                                url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link2.dae"
+                                ccw FALSE
+                              }
+                            ]
+                          }
+                          HingeJoint {
+                            jointParameters HingeJointParameters {
+                              axis 0.000000 0.000000 -1.000000
+                              anchor 0.000000 0.000000 -0.066250
+                            }
+                            device [
+                              RotationalMotor {
+                                name "openarm_left_joint3"
+                                maxVelocity 5.4454
+                                minPosition -1.5708
+                                maxPosition 1.5708
+                                maxTorque 27.0
+                              }
+                              PositionSensor {
+                                name "openarm_left_joint3_sensor"
+                              }
+                            ]
+                            endPoint Solid {
+                              translation 0.000000 0.000000 -0.066250
+                              children [
+                                DEF link3_visual CadShape {
+                                  url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link3.dae"
+                                }
+                                HingeJoint {
+                                  jointParameters HingeJointParameters {
+                                    axis 0.000000 -1.000000 0.000000
+                                    anchor 0.000000 0.000000 -0.153750
+                                  }
+                                  device [
+                                    RotationalMotor {
+                                      name "openarm_left_joint4"
+                                      maxVelocity 5.4454
+                                      maxPosition 2.4435
+                                      maxTorque 27.0
+                                    }
+                                    PositionSensor {
+                                      name "openarm_left_joint4_sensor"
+                                    }
+                                  ]
+                                  endPoint Solid {
+                                    translation 0.000000 0.000000 -0.153750
+                                    children [
+                                      DEF link4_visual CadShape {
+                                        url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link4.dae"
+                                      }
+                                      HingeJoint {
+                                        jointParameters HingeJointParameters {
+                                          axis 0.000000 0.000000 -1.000000
+                                          anchor 0.000000 0.000000 -0.095500
+                                        }
+                                        device [
+                                          RotationalMotor {
+                                            name "openarm_left_joint5"
+                                            maxVelocity 20.944
+                                            minPosition -1.5708
+                                            maxPosition 1.5708
+                                            maxTorque 7.0
+                                          }
+                                          PositionSensor {
+                                            name "openarm_left_joint5_sensor"
+                                          }
+                                        ]
+                                        endPoint Solid {
+                                          translation 0.000000 0.000000 -0.095500
+                                          children [
+                                            Transform {
+                                              scale 1.000000 -1.000000 1.000000
+                                              children [
+                                                DEF link5_visual_cw CadShape {
+                                                  url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link5.dae"
+                                                  ccw FALSE
+                                                }
+                                              ]
+                                            }
+                                            HingeJoint {
+                                              jointParameters HingeJointParameters {
+                                                axis 0.000000 -1.000000 0.000000
+                                                anchor 0.000000 0.000000 -0.120500
+                                              }
+                                              device [
+                                                RotationalMotor {
+                                                  name "openarm_left_joint6"
+                                                  maxVelocity 20.944
+                                                  minPosition -0.7854
+                                                  maxPosition 0.7854
+                                                  maxTorque 7.0
+                                                }
+                                                PositionSensor {
+                                                  name "openarm_left_joint6_sensor"
+                                                }
+                                              ]
+                                              endPoint Solid {
+                                                translation 0.000000 0.000000 -0.120500
+                                                children [
+                                                  Transform {
+                                                    scale 1.000000 -1.000000 1.000000
+                                                    children [
+                                                      DEF link6_visual_cw CadShape {
+                                                        url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link6.dae"
+                                                        ccw FALSE
+                                                      }
+                                                    ]
+                                                  }
+                                                  HingeJoint {
+                                                    jointParameters HingeJointParameters {
+                                                    }
+                                                    device [
+                                                      RotationalMotor {
+                                                        name "openarm_left_joint7"
+                                                        maxVelocity 20.944
+                                                        minPosition -1.5708
+                                                        maxPosition 1.5708
+                                                        maxTorque 7.0
+                                                      }
+                                                      PositionSensor {
+                                                        name "openarm_left_joint7_sensor"
+                                                      }
+                                                    ]
+                                                    endPoint Solid {
+                                                      children [
+                                                        Transform {
+                                                          translation 0.020500 0.000000 0.000000
+                                                          scale 1.000000 -1.000000 1.000000
+                                                          children [
+                                                            DEF ee_base_link_visual_cw CadShape {
+                                                              url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/ee_base_link.dae"
+                                                              ccw FALSE
+                                                            }
+                                                          ]
+                                                        }
+                                                        HingeJoint {
+                                                          jointParameters HingeJointParameters {
+                                                            axis -1.000000 0.000000 0.000000
+                                                            anchor -0.001430 -0.018000 -0.068000
+                                                          }
+                                                          device [
+                                                            RotationalMotor {
+                                                              name "openarm_left_finger_joint1"
+                                                              maxVelocity 5.0
+                                                              maxPosition 0.7854
+                                                              maxTorque 7.0
+                                                            }
+                                                            PositionSensor {
+                                                              name "openarm_left_finger_joint1_sensor"
+                                                            }
+                                                          ]
+                                                          endPoint Solid {
+                                                            translation -0.001430 -0.018000 -0.068000
+                                                            children [
+                                                              Transform {
+                                                                scale 1.000000 -1.000000 1.000000
+                                                                children [
+                                                                  DEF finger_inner_visual_cw CadShape {
+                                                                    url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_inner.dae"
+                                                                    ccw FALSE
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                            name "openarm_left_ee_link1"
+                                                            boundingObject Group {
+                                                              children [
+                                                                Pose {
+                                                                  translation 0.0000 0.0040 -0.0860
+                                                                  children [
+                                                                    Box { size 0.0580 0.0330 0.0340 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation 0.0000 -0.0070 -0.0525
+                                                                  children [
+                                                                    Box { size 0.0570 0.0330 0.0370 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation -0.0145 -0.0040 -0.0175
+                                                                  children [
+                                                                    Box { size 0.0280 0.0390 0.0370 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation -0.0230 0.0000 0.0075
+                                                                  children [
+                                                                    Box { size 0.0120 0.0340 0.0170 }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                            physics Physics {
+                                                              density -1
+                                                              mass 0.125979
+                                                              centerOfMass [ -0.012499 -0.001766 -0.024166 ]
+                                                              inertiaMatrix [
+                                                                3.611054e-05 3.621374e-05 1.749590e-05
+                                                                -1.358802e-06 7.139163e-06 3.603438e-06
+                                                              ]
+                                                            }
+                                                          }
+                                                        }
+                                                        HingeJoint {
+                                                          jointParameters HingeJointParameters {
+                                                            anchor -0.001430 0.018000 -0.068000
+                                                          }
+                                                          device [
+                                                            RotationalMotor {
+                                                              name "openarm_left_finger_joint2"
+                                                              maxVelocity 5.0
+                                                              maxPosition 0.7854
+                                                              maxTorque 7.0
+                                                            }
+                                                            PositionSensor {
+                                                              name "openarm_left_finger_joint2_sensor"
+                                                            }
+                                                          ]
+                                                          endPoint Solid {
+                                                            translation -0.001430 0.018000 -0.068000
+                                                            children [
+                                                              Transform {
+                                                                scale 1.000000 -1.000000 1.000000
+                                                                children [
+                                                                  DEF finger_outer_visual_cw CadShape {
+                                                                    url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_outer.dae"
+                                                                    ccw FALSE
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                            name "openarm_left_ee_link2"
+                                                            boundingObject Group {
+                                                              children [
+                                                                Pose {
+                                                                  translation 0.0000 -0.0040 -0.0860
+                                                                  children [
+                                                                    Box { size 0.0580 0.0330 0.0340 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation 0.0000 0.0070 -0.0525
+                                                                  children [
+                                                                    Box { size 0.0570 0.0330 0.0370 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation -0.0145 0.0040 -0.0175
+                                                                  children [
+                                                                    Box { size 0.0280 0.0390 0.0370 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation -0.0230 -0.0000 0.0075
+                                                                  children [
+                                                                    Box { size 0.0120 0.0340 0.0170 }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                            physics Physics {
+                                                              density -1
+                                                              mass 0.113720
+                                                              centerOfMass [ -0.012796 0.002018 -0.026792 ]
+                                                              inertiaMatrix [
+                                                                3.456500e-05 3.530600e-05 1.657100e-05
+                                                                1.339200e-06 7.157600e-06 -3.717200e-06
+                                                              ]
+                                                            }
+                                                          }
+                                                        }
+                                                      ]
+                                                      name "openarm_left_ee_base_link"
+                                                      boundingObject DEF openarm_left_ee_base_link_collision_0 Mesh {
+                                                        url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_ee_base_link_collision_0.stl"
+                                                      }
+                                                      physics Physics {
+                                                        density -1
+                                                        mass 0.528320
+                                                        centerOfMass [ 0.013790 -0.008407 -0.059380 ]
+                                                        inertiaMatrix [
+                                                          2.191100e-04 1.562700e-04 1.659000e-04
+                                                          -4.168300e-06 1.404300e-06 1.512400e-06
+                                                        ]
+                                                      }
+                                                    }
+                                                  }
+                                                ]
+                                                name "openarm_left_link6"
+                                                boundingObject DEF openarm_left_link6_collision_0 Mesh {
+                                                  url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link6_collision_0.stl"
+                                                }
+                                                physics Physics {
+                                                  density -1
+                                                  mass 0.475203
+                                                  centerOfMass [ 0.000023 -0.000686 0.000054 ]
+                                                  inertiaMatrix [
+                                                    1.792759e-04 1.362475e-04 1.353407e-04
+                                                    -6.584393e-08 -3.371012e-08 -3.322536e-08
+                                                  ]
+                                                }
+                                              }
+                                            }
+                                          ]
+                                          name "openarm_left_link5"
+                                          boundingObject DEF openarm_left_link5_collision_0 Mesh {
+                                            url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link5_collision_0.stl"
+                                          }
+                                          physics Physics {
+                                            density -1
+                                            mass 0.615659
+                                            centerOfMass [ -0.000737 0.000412 -0.047094 ]
+                                            inertiaMatrix [
+                                              2.796534e-04 3.345996e-04 1.766625e-04
+                                              -3.317453e-06 7.680973e-07 1.499344e-07
+                                            ]
+                                          }
+                                        }
+                                      }
+                                    ]
+                                    name "openarm_left_link4"
+                                    boundingObject DEF openarm_left_link4_collision_0 Mesh {
+                                      url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link4_collision_0.stl"
+                                    }
+                                    physics Physics {
+                                      density -1
+                                      mass 0.634853
+                                      centerOfMass [ -0.003103 -0.001365 -0.057460 ]
+                                      inertiaMatrix [
+                                        4.690036e-04 4.339263e-04 2.452114e-04
+                                        5.636269e-06 -1.778780e-06 3.417578e-06
+                                      ]
+                                    }
+                                  }
+                                }
+                              ]
+                              name "openarm_left_link3"
+                              boundingObject DEF openarm_left_link3_collision_0 Mesh {
+                                url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link3_collision_0.stl"
+                              }
+                              physics Physics {
+                                density -1
+                                mass 1.073863
+                                centerOfMass [ -0.003009 -0.000515 -0.109368 ]
+                                inertiaMatrix [
+                                  1.289396e-03 1.140190e-03 5.597655e-04
+                                  -2.299510e-07 -6.761619e-05 -1.062608e-05
+                                ]
+                              }
+                            }
+                          }
+                        ]
+                        name "openarm_left_link2"
+                        boundingObject DEF openarm_left_link2_collision_0 Mesh {
+                          url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link2_collision_0.stl"
+                        }
+                        physics Physics {
+                          density -1
+                          mass 0.277509
+                          centerOfMass [ -0.024718 -0.000000 -0.031264 ]
+                          inertiaMatrix [
+                            1.535888e-04 1.130622e-04 8.229994e-05
+                            2.944226e-10 5.210561e-06 -3.758169e-10
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                  name "openarm_left_link1"
+                  boundingObject DEF openarm_left_link1_collision_0 Mesh {
+                    url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_link1_collision_0.stl"
+                  }
+                  physics Physics {
+                    density -1
+                    mass 1.141668
+                    centerOfMass [ 0.000900 0.044466 0.000029 ]
+                    inertiaMatrix [
+                      1.094321e-03 7.591997e-04 6.706592e-04
+                      -9.416287e-06 4.534222e-08 -6.667557e-08
+                    ]
+                  }
+                }
+              }
+            ]
+            name "openarm_left_base_link"
+            boundingObject DEF openarm_left_base_link_collision_0 Mesh {
+              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_left_base_link_collision_0.stl"
+            }
+            physics Physics {
+              density -1
+              mass 1.143228
+              centerOfMass [ 0.002531 0.025819 0.000027 ]
+              inertiaMatrix [
+                1.136078e-03 1.599352e-03 7.505420e-04
+                -3.814880e-07 1.091612e-08 -2.752142e-08
+              ]
+            }
+          }
+          Solid {
+            translation 0.000000 -0.030000 0.697000
+            children [
+              DEF base_link_visual CadShape {
+                url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/base_link.dae"
+              }
+              HingeJoint {
+                jointParameters HingeJointParameters {
+                  axis 0.000000 -1.000000 0.000000
+                  anchor 0.000000 -0.062500 0.000000
+                }
+                device [
+                  RotationalMotor {
+                    name "openarm_right_joint1"
+                    maxVelocity 16.755
+                    minPosition -1.3963
+                    maxPosition 3.4907
+                    maxTorque 40.0
+                  }
+                  PositionSensor {
+                    name "openarm_right_joint1_sensor"
+                  }
+                ]
+                endPoint Solid {
+                  translation 0.000000 -0.062500 0.000000
+                  children [
+                    DEF link1_visual CadShape {
+                      url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link1.dae"
+                    }
+                    HingeJoint {
+                      jointParameters HingeJointParameters {
+                        axis -1.000000 0.000000 0.000000
+                        anchor 0.000000 -0.060000 0.000000
+                      }
+                      device [
+                        RotationalMotor {
+                          name "openarm_right_joint2"
+                          maxVelocity 16.755
+                          minPosition -0.17453
+                          maxPosition 3.3161
+                          maxTorque 40.0
+                        }
+                        PositionSensor {
+                          name "openarm_right_joint2_sensor"
+                        }
+                      ]
+                      endPoint Solid {
+                        translation 0.000000 -0.060000 0.000000
+                        children [
+                          DEF link2_visual CadShape {
+                            url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link2.dae"
+                          }
+                          HingeJoint {
+                            jointParameters HingeJointParameters {
+                              axis 0.000000 0.000000 -1.000000
+                              anchor 0.000000 0.000000 -0.066250
+                            }
+                            device [
+                              RotationalMotor {
+                                name "openarm_right_joint3"
+                                maxVelocity 5.4454
+                                minPosition -1.5708
+                                maxPosition 1.5708
+                                maxTorque 27.0
+                              }
+                              PositionSensor {
+                                name "openarm_right_joint3_sensor"
+                              }
+                            ]
+                            endPoint Solid {
+                              translation 0.000000 0.000000 -0.066250
+                              children [
+                                USE link3_visual
+                                HingeJoint {
+                                  jointParameters HingeJointParameters {
+                                    axis 0.000000 -1.000000 0.000000
+                                    anchor 0.000000 0.000000 -0.153750
+                                  }
+                                  device [
+                                    RotationalMotor {
+                                      name "openarm_right_joint4"
+                                      maxVelocity 5.4454
+                                      maxPosition 2.4435
+                                      maxTorque 27.0
+                                    }
+                                    PositionSensor {
+                                      name "openarm_right_joint4_sensor"
+                                    }
+                                  ]
+                                  endPoint Solid {
+                                    translation 0.000000 0.000000 -0.153750
+                                    children [
+                                      USE link4_visual
+                                      HingeJoint {
+                                        jointParameters HingeJointParameters {
+                                          axis 0.000000 0.000000 -1.000000
+                                          anchor 0.000000 0.000000 -0.095500
+                                        }
+                                        device [
+                                          RotationalMotor {
+                                            name "openarm_right_joint5"
+                                            maxVelocity 20.944
+                                            minPosition -1.5708
+                                            maxPosition 1.5708
+                                            maxTorque 7.0
+                                          }
+                                          PositionSensor {
+                                            name "openarm_right_joint5_sensor"
+                                          }
+                                        ]
+                                        endPoint Solid {
+                                          translation 0.000000 0.000000 -0.095500
+                                          children [
+                                            DEF link5_visual CadShape {
+                                              url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link5.dae"
+                                            }
+                                            HingeJoint {
+                                              jointParameters HingeJointParameters {
+                                                axis 0.000000 1.000000 0.000000
+                                                anchor 0.000000 0.000000 -0.120500
+                                              }
+                                              device [
+                                                RotationalMotor {
+                                                  name "openarm_right_joint6"
+                                                  maxVelocity 20.944
+                                                  minPosition -0.7854
+                                                  maxPosition 0.7854
+                                                  maxTorque 7.0
+                                                }
+                                                PositionSensor {
+                                                  name "openarm_right_joint6_sensor"
+                                                }
+                                              ]
+                                              endPoint Solid {
+                                                translation 0.000000 0.000000 -0.120500
+                                                children [
+                                                  DEF link6_visual CadShape {
+                                                    url "/home/desktop/OpenArm/openarm_description/assets/arm/openarm_v2.0/meshes/visual/link6.dae"
+                                                  }
+                                                  HingeJoint {
+                                                    jointParameters HingeJointParameters {
+                                                    }
+                                                    device [
+                                                      RotationalMotor {
+                                                        name "openarm_right_joint7"
+                                                        maxVelocity 20.944
+                                                        minPosition -1.5708
+                                                        maxPosition 1.5708
+                                                        maxTorque 7.0
+                                                      }
+                                                      PositionSensor {
+                                                        name "openarm_right_joint7_sensor"
+                                                      }
+                                                    ]
+                                                    endPoint Solid {
+                                                      children [
+                                                        Pose {
+                                                          translation 0.020500 0.000000 0.000000
+                                                          children [
+                                                            DEF ee_base_link_visual CadShape {
+                                                              url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/ee_base_link.dae"
+                                                            }
+                                                          ]
+                                                        }
+                                                        HingeJoint {
+                                                          jointParameters HingeJointParameters {
+                                                            axis -1.000000 0.000000 0.000000
+                                                            anchor -0.001430 0.018000 -0.068000
+                                                          }
+                                                          device [
+                                                            RotationalMotor {
+                                                              name "openarm_right_finger_joint1"
+                                                              maxVelocity 5.0
+                                                              minPosition -0.7854
+                                                              maxTorque 7.0
+                                                            }
+                                                            PositionSensor {
+                                                              name "openarm_right_finger_joint1_sensor"
+                                                            }
+                                                          ]
+                                                          endPoint Solid {
+                                                            translation -0.001430 0.018000 -0.068000
+                                                            children [
+                                                              DEF finger_inner_visual CadShape {
+                                                                url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_inner.dae"
+                                                              }
+                                                            ]
+                                                            name "openarm_right_ee_link1"
+                                                            boundingObject Group {
+                                                              children [
+                                                                Pose {
+                                                                  translation 0.0000 -0.0040 -0.0860
+                                                                  children [
+                                                                    Box { size 0.0580 0.0330 0.0340 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation 0.0000 0.0070 -0.0525
+                                                                  children [
+                                                                    Box { size 0.0570 0.0330 0.0370 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation -0.0145 0.0040 -0.0175
+                                                                  children [
+                                                                    Box { size 0.0280 0.0390 0.0370 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation -0.0230 -0.0000 0.0075
+                                                                  children [
+                                                                    Box { size 0.0120 0.0340 0.0170 }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                            physics Physics {
+                                                              density -1
+                                                              mass 0.125979
+                                                              centerOfMass [ -0.012499 0.001766 -0.024166 ]
+                                                              inertiaMatrix [
+                                                                3.611054e-05 3.621374e-05 1.749590e-05
+                                                                1.358802e-06 7.139163e-06 -3.603438e-06
+                                                              ]
+                                                            }
+                                                          }
+                                                        }
+                                                        HingeJoint {
+                                                          jointParameters HingeJointParameters {
+                                                            anchor -0.001430 -0.018000 -0.068000
+                                                          }
+                                                          device [
+                                                            RotationalMotor {
+                                                              name "openarm_right_finger_joint2"
+                                                              maxVelocity 5.0
+                                                              minPosition -0.7854
+                                                              maxTorque 7.0
+                                                            }
+                                                            PositionSensor {
+                                                              name "openarm_right_finger_joint2_sensor"
+                                                            }
+                                                          ]
+                                                          endPoint Solid {
+                                                            translation -0.001430 -0.018000 -0.068000
+                                                            children [
+                                                              DEF finger_outer_visual CadShape {
+                                                                url "/home/desktop/OpenArm/openarm_description/assets/end_effector/pinch_gripper/meshes/visual/finger_outer.dae"
+                                                              }
+                                                            ]
+                                                            name "openarm_right_ee_link2"
+                                                            boundingObject Group {
+                                                              children [
+                                                                Pose {
+                                                                  translation 0.0000 0.0040 -0.0860
+                                                                  children [
+                                                                    Box { size 0.0580 0.0330 0.0340 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation 0.0000 -0.0070 -0.0525
+                                                                  children [
+                                                                    Box { size 0.0570 0.0330 0.0370 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation -0.0145 -0.0040 -0.0175
+                                                                  children [
+                                                                    Box { size 0.0280 0.0390 0.0370 }
+                                                                  ]
+                                                                }
+                                                                Pose {
+                                                                  translation -0.0230 0.0000 0.0075
+                                                                  children [
+                                                                    Box { size 0.0120 0.0340 0.0170 }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                            physics Physics {
+                                                              density -1
+                                                              mass 0.113720
+                                                              centerOfMass [ -0.012796 -0.002018 -0.026792 ]
+                                                              inertiaMatrix [
+                                                                3.456500e-05 3.530600e-05 1.657100e-05
+                                                                -1.339200e-06 7.157600e-06 3.717200e-06
+                                                              ]
+                                                            }
+                                                          }
+                                                        }
+                                                      ]
+                                                      name "openarm_right_ee_base_link"
+                                                      boundingObject DEF openarm_right_ee_base_link_collision_0 Mesh {
+                                                        url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_ee_base_link_collision_0.stl"
+                                                      }
+                                                      physics Physics {
+                                                        density -1
+                                                        mass 0.528320
+                                                        centerOfMass [ 0.013790 0.008407 -0.059380 ]
+                                                        inertiaMatrix [
+                                                          2.191100e-04 1.562700e-04 1.659000e-04
+                                                          4.168300e-06 1.404300e-06 -1.512400e-06
+                                                        ]
+                                                      }
+                                                    }
+                                                  }
+                                                ]
+                                                name "openarm_right_link6"
+                                                boundingObject DEF openarm_right_link6_collision_0 Mesh {
+                                                  url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link6_collision_0.stl"
+                                                }
+                                                physics Physics {
+                                                  density -1
+                                                  mass 0.475203
+                                                  centerOfMass [ 0.000023 0.000686 0.000054 ]
+                                                  inertiaMatrix [
+                                                    1.792759e-04 1.362475e-04 1.353407e-04
+                                                    6.584393e-08 -3.371012e-08 3.322536e-08
+                                                  ]
+                                                }
+                                              }
+                                            }
+                                          ]
+                                          name "openarm_right_link5"
+                                          boundingObject DEF openarm_right_link5_collision_0 Mesh {
+                                            url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link5_collision_0.stl"
+                                          }
+                                          physics Physics {
+                                            density -1
+                                            mass 0.615659
+                                            centerOfMass [ -0.000737 -0.000412 -0.047094 ]
+                                            inertiaMatrix [
+                                              2.796534e-04 3.345996e-04 1.766625e-04
+                                              3.317453e-06 7.680973e-07 -1.499344e-07
+                                            ]
+                                          }
+                                        }
+                                      }
+                                    ]
+                                    name "openarm_right_link4"
+                                    boundingObject DEF openarm_right_link4_collision_0 Mesh {
+                                      url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link4_collision_0.stl"
+                                    }
+                                    physics Physics {
+                                      density -1
+                                      mass 0.634853
+                                      centerOfMass [ -0.003103 -0.001365 -0.057460 ]
+                                      inertiaMatrix [
+                                        4.690036e-04 4.339263e-04 2.452114e-04
+                                        5.636269e-06 -1.778780e-06 3.417578e-06
+                                      ]
+                                    }
+                                  }
+                                }
+                              ]
+                              name "openarm_right_link3"
+                              boundingObject DEF openarm_right_link3_collision_0 Mesh {
+                                url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link3_collision_0.stl"
+                              }
+                              physics Physics {
+                                density -1
+                                mass 1.073863
+                                centerOfMass [ -0.003009 -0.000515 -0.109368 ]
+                                inertiaMatrix [
+                                  1.289396e-03 1.140190e-03 5.597655e-04
+                                  -2.299510e-07 -6.761619e-05 -1.062608e-05
+                                ]
+                              }
+                            }
+                          }
+                        ]
+                        name "openarm_right_link2"
+                        boundingObject DEF openarm_right_link2_collision_0 Mesh {
+                          url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link2_collision_0.stl"
+                        }
+                        physics Physics {
+                          density -1
+                          mass 0.277509
+                          centerOfMass [ -0.024718 0.000000 -0.031264 ]
+                          inertiaMatrix [
+                            1.535888e-04 1.130622e-04 8.229994e-05
+                            -2.944226e-10 5.210561e-06 3.758169e-10
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                  name "openarm_right_link1"
+                  boundingObject DEF openarm_right_link1_collision_0 Mesh {
+                    url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_link1_collision_0.stl"
+                  }
+                  physics Physics {
+                    density -1
+                    mass 1.141668
+                    centerOfMass [ 0.000900 -0.044466 0.000029 ]
+                    inertiaMatrix [
+                      1.094321e-03 7.591997e-04 6.706592e-04
+                      9.416287e-06 4.534222e-08 6.667557e-08
+                    ]
+                  }
+                }
+              }
+            ]
+            name "openarm_right_base_link"
+            boundingObject DEF openarm_right_base_link_collision_0 Mesh {
+              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_right_base_link_collision_0.stl"
+            }
+            physics Physics {
+              density -1
+              mass 1.143228
+              centerOfMass [ 0.002531 -0.025819 0.000027 ]
+              inertiaMatrix [
+                1.136078e-03 1.599352e-03 7.505420e-04
+                3.814880e-07 1.091612e-08 2.752142e-08
+              ]
+            }
+          }
+        ]
+        name "openarm_body_link0"
+        boundingObject Group {
+          children [
+            DEF openarm_body_link0_column_collision_0 Mesh {
+              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_column_collision_0.stl"
+            }
+            DEF openarm_body_link0_diagonal_brace_collision_0 Mesh {
+              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_diagonal_brace_collision_0.stl"
+            }
+            DEF openarm_body_link0_chest_cover_collision_0 Mesh {
+              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_chest_cover_collision_0.stl"
+            }
+            DEF openarm_body_link0_base_plate_collision_0 Mesh {
+              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_base_plate_collision_0.stl"
+            }
+            DEF openarm_body_link0_base_bracket_left_collision_0 Mesh {
+              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_base_bracket_left_collision_0.stl"
+            }
+            DEF openarm_body_link0_base_bracket_right_collision_0 Mesh {
+              url "/home/desktop/OpenArm/openarm_webots/meshes/collision_optimized/openarm_body_link0_base_bracket_right_collision_0.stl"
+            }
+          ]
+        }
+        physics Physics {
+          density -1
+          mass 3.734812
+          centerOfMass [ -0.016272 0.000000 0.243365 ]
+          inertiaMatrix [
+            2.475197e-01 2.516022e-01 1.401836e-02
+            0.000000e+00 0.000000e+00 0.000000e+00
+          ]
+        }
+      }
+    ]
+    name IS name
+  }
+}
